@@ -1586,6 +1586,7 @@ const paginas = {
           <img src="assets/galeria-afiliacion-2.jpg" alt="Material de afiliación de SINTRAINCES">
           <figcaption><strong>Material de afiliación</strong><small>Comunicación y afiliación</small></figcaption>
         </figure>
+        
         <figure class="galeria-item galeria-ancha"
           data-categoria="actividad"
           onclick="abrirGaleria(this)">
@@ -1594,6 +1595,17 @@ const paginas = {
         <figcaption>
           <strong>Visita al Centro de Formación Socialista José Leonardo Chirinos</strong>
           <small>Seccional Bolívar | Octubre 2026</small>
+        </figcaption>
+        </figure>
+
+        <figure class="galeria-item galeria-ancha"
+          data-categoria="actividad"
+          onclick="abrirGaleria(this)">
+          <img src="assets/actividad-bolivar2-octubre-2026.jpeg"
+          alt="Visita de SINTRAINCES Bolívar al Centro de Formación Socialista San Felix, estado Bolívar">
+        <figcaption>
+          <strong>Visita al Centro de Formación Socialista San Felix</strong>
+          <small>Seccional Bolívar | 25 de Octubre 2026</small>
         </figcaption>
         </figure>
 
