@@ -1756,6 +1756,13 @@ window.actividadesData = [
     imagen: 'assets/actividad-bolivar-octubre-2026.jpeg',
     fecha: 'Octubre 2026',
     descripcion: 'Visita de la Secretaria General de SINTRAINCES, Seccional Bolívar, al Centro de Formación Socialista José Leonardo Chirinos de San Félix, estado Bolívar. Reunión informativa para impulsar los procesos vinculados a la elección de los delegados de prevención y la posterior conformación del Comité de Salud y Seguridad Laboral. Durante la visita también se documentó el estado de las instalaciones del centro.',
+    etiqueta: 'Seccional Bolívar San Felix'
+  },
+  {
+    titulo: 'Visita al Centro de Formación Socialista San Felix, del Estado Bolívar',
+    imagen: 'assets/actividad-bolivar2-octubre-2026.jpeg',
+    fecha: '25 de Octubre 2026',
+    descripcion: 'Visita de la Secretaria General de SINTRAINCES, Seccional Bolívar, al Centro de Formación Socialista San Felix, estado Bolívar. Reunión informativa para impulsar los procesos vinculados a la elección de los delegados de prevención y la posterior conformación del Comité de Salud y Seguridad Laboral. Durante la visita también se documentó el estado de las instalaciones del centro.',
     etiqueta: 'Seccional Bolívar'
   },
   {
