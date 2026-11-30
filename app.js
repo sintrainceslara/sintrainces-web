@@ -1609,6 +1609,17 @@ const paginas = {
         </figcaption>
         </figure>
 
+        <figure class="galeria-item galeria-ancha"
+          data-categoria="actividad"
+          onclick="abrirGaleria(this)">
+          <img src="assets/actividad-bolivar3-octubre-2026.jpeg"
+          alt="Visita de SINTRAINCES Bolívar al Centro de Formación Socialista Manuel C. Piar, Puerto Ordaz, estado Bolívar">
+        <figcaption>
+          <strong>Visita al Centro de Formación Socialista Manuel C. Piar, Puerto Ordaz, estado Bolívar"></strong>
+          <small>Seccional Bolívar | 28 de Octubre 2026</small>
+        </figcaption>
+        </figure>
+
         <figure class="galeria-item galeria-ancha" data-categoria="actividad" onclick="abrirGaleria(this)">
           <video src="assets/navidad-2026-prueba.mp4" muted playsinline preload="metadata"></video>
           <figcaption>
@@ -1749,7 +1760,6 @@ function iniciarDestacado() {
   }, 7000);
 }
 
-
 window.actividadesData = [
   {
     titulo: 'Asamblea y encuentro de trabajadores',
@@ -1777,6 +1787,13 @@ window.actividadesData = [
     descripcion: 'Visita de la Secretaria General de SINTRAINCES, Seccional Bolívar, al Centro de Formación Socialista San Felix, estado Bolívar. Reunión informativa para impulsar los procesos vinculados a la elección de los delegados de prevención y la posterior conformación del Comité de Salud y Seguridad Laboral. Durante la visita también se documentó el estado de las instalaciones del centro.',
     etiqueta: 'Seccional Bolívar'
   },
+    {
+    titulo: 'Visita al Centro de Formación Socialista Manuel C. Piar, Puerto Ordaz, Estado Bolívar',
+    imagen: 'assets/actividad-bolivar3-octubre-2026.jpeg',
+    fecha: '28 de Octubre 2026',
+    descripcion: 'Visita de la Secretaria General de SINTRAINCES, Seccional Bolívar, al Centro de Formación Socialista Manuel C. Piar, estado Bolívar. Reunión informativa para impulsar los procesos vinculados a la elección de los delegados de prevención y la posterior conformación del Comité de Salud y Seguridad Laboral. Durante la visita también se documentó el estado de las instalaciones del centro.',
+    etiqueta: 'Seccional Bolívar'
+  },
   {
     titulo: 'SINTRAINCES celebra la Navidad 2026',
     video: 'assets/navidad-2026-prueba.mp4',
@@ -1785,10 +1802,7 @@ window.actividadesData = [
   }
 ];
 
-
 let actividadActual = 0;
-
-
 
 function renderActividad() {
   const item = window.actividadesData[actividadActual];
