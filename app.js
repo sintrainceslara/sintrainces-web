@@ -1791,7 +1791,7 @@ window.actividadesData = [
     titulo: 'Visita al Centro de Formación Socialista Manuel C. Piar, Puerto Ordaz, Estado Bolívar',
     imagen: 'assets/actividad-bolivar3-octubre-2026.jpeg',
     fecha: '28 de Octubre 2026',
-    descripcion: 'Visita de la Secretaria General de SINTRAINCES, Seccional Bolívar, al Centro de Formación Socialista Manuel C. Piar, estado Bolívar. Reunión informativa para impulsar los procesos vinculados a la elección de los delegados de prevención y la posterior conformación del Comité de Salud y Seguridad Laboral. Durante la visita también se documentó el estado de las instalaciones del centro.',
+    descripcion: 'Visita de la Secretaria General de SINTRAINCES, Seccional Bolívar, al Centro de Formación Socialista Manuel C. Piar, estado Bolívar. Reunión informativa para impulsar los procesos vinculados a la elección de los delegados de prevención y la posterior conformación del Comité de Salud y Seguridad Laboral. Durante la visita también se documentó el estado de las instalaciones del centro, consiguiendose estás en un deplorables condiciones, a pesar de que alli funciona la Sede Regional del INCES.',
     etiqueta: 'Seccional Bolívar'
   },
   {
