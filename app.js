@@ -1760,10 +1760,12 @@ window.actividadesData = [
 let actividadActual = 0;
 
 
+
 function renderActividad() {
   const item = window.actividadesData[actividadActual];
   const contenedor = document.getElementById('actividadDestacada');
   const dots = document.getElementById('actividadDots');
+
   if (!contenedor || !item) return;
 
   const contenidoMultimedia = item.video
@@ -1781,22 +1783,34 @@ function renderActividad() {
     : `
       <div class="actividad-foto-wrap">
         <img src="${item.imagen}" alt="${item.titulo}" class="actividad-foto">
-        <img src="assets/logo-sintrainces.jpg" alt="Logo SINTRAINCES" class="actividad-logo-superpuesto">
+        <img src="assets/logo-sintrainces.jpg"
+             alt="Logo SINTRAINCES"
+             class="actividad-logo-superpuesto">
       </div>`;
 
   contenedor.innerHTML = `
     <article class="actividad-card">
       ${contenidoMultimedia}
+
       <div class="actividad-texto">
         <span class="destacado-tipo">${item.etiqueta}</span>
+
+        ${item.fecha ? `
+          <span class="actividad-fecha">${item.fecha}</span>
+        ` : ''}
+
         <h3>${item.titulo}</h3>
         <p>${item.descripcion}</p>
       </div>
     </article>`;
 
-  dots.innerHTML = window.actividadesData.map((_, i) =>
-    `<button class="destacado-dot ${i === actividadActual ? 'activo' : ''}" onclick="irAActividad(${i})" aria-label="Ir a actividad ${i+1}"></button>`
-  ).join('');
+  if (dots) {
+    dots.innerHTML = window.actividadesData.map((_, i) =>
+      `<button class="destacado-dot ${i === actividadActual ? 'activo' : ''}"
+        onclick="irAActividad(${i})"
+        aria-label="Ir a actividad ${i+1}"></button>`
+    ).join('');
+  }
 }
 
 function cambiarActividad(direccion) {
