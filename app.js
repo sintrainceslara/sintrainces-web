@@ -1727,6 +1727,7 @@ function iniciarDestacado() {
   }, 7000);
 }
 
+
 window.actividadesData = [
   {
     titulo: 'Asamblea y encuentro de trabajadores',
@@ -1740,13 +1741,21 @@ window.actividadesData = [
     descripcion: 'Material gráfico de una jornada de afiliación y actualización de datos de SINTRAINCES. La pieza conserva la información y fechas que aparecen en la imagen original.',
     etiqueta: 'Afiliación y actualización'
   },
-    {
+  {
+    titulo: 'Visita al Centro de Formación Socialista José Leonardo Chirinos',
+    imagen: 'assets/actividad-bolivar-octubre-2026.jpeg',
+    fecha: 'Octubre 2026',
+    descripcion: 'Visita de la Secretaria General de SINTRAINCES, Seccional Bolívar, al Centro de Formación Socialista José Leonardo Chirinos de San Félix, estado Bolívar. Reunión informativa para impulsar los procesos vinculados a la elección de los delegados de prevención y la posterior conformación del Comité de Salud y Seguridad Laboral. Durante la visita también se documentó el estado de las instalaciones del centro.',
+    etiqueta: 'Seccional Bolívar'
+  },
+  {
     titulo: 'SINTRAINCES celebra la Navidad 2026',
     video: 'assets/navidad-2026-prueba.mp4',
     descripcion: 'Video de prueba. Próximamente incorporaremos los mensajes de las seccionales de SINTRAINCES para compartir nuestra celebración navideña.',
     etiqueta: 'Actividad institucional'
   }
 ];
+
 
 let actividadActual = 0;
 
