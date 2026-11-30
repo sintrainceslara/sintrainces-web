@@ -749,3 +749,14 @@ main { min-height: 65vh; }
     width: 100% !important;
   }
 }
+
+
+.actividad-fecha {
+  display: block;
+  color: #777;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 5px 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
